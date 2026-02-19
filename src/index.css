@@ -1,0 +1,148 @@
+@import url('https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@300;400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 210 20% 98%;
+    --foreground: 215 25% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 25% 12%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 215 25% 12%;
+
+    --primary: 200 80% 35%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 210 15% 93%;
+    --secondary-foreground: 215 25% 12%;
+
+    --muted: 210 15% 95%;
+    --muted-foreground: 215 12% 50%;
+
+    --accent: 170 65% 40%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 72% 51%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 210 18% 87%;
+    --input: 210 18% 87%;
+    --ring: 200 80% 35%;
+
+    --radius: 0.5rem;
+
+    /* Custom tokens */
+    --surface-elevated: 0 0% 100%;
+    --bio-process: 200 75% 45%;
+    --mol-function: 280 55% 50%;
+    --cell-component: 145 55% 40%;
+    --data-highlight: 45 90% 55%;
+    --graph-edge: 210 15% 75%;
+    --code-bg: 215 25% 96%;
+
+    --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+    --font-mono: 'IBM Plex Mono', ui-monospace, monospace;
+
+    --sidebar-background: 215 25% 12%;
+    --sidebar-foreground: 210 15% 85%;
+    --sidebar-primary: 200 80% 50%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 20% 18%;
+    --sidebar-accent-foreground: 210 15% 85%;
+    --sidebar-border: 215 20% 22%;
+    --sidebar-ring: 200 80% 50%;
+  }
+
+  .dark {
+    --background: 215 28% 8%;
+    --foreground: 210 15% 90%;
+
+    --card: 215 25% 12%;
+    --card-foreground: 210 15% 90%;
+
+    --popover: 215 25% 12%;
+    --popover-foreground: 210 15% 90%;
+
+    --primary: 200 75% 50%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 215 20% 18%;
+    --secondary-foreground: 210 15% 90%;
+
+    --muted: 215 20% 16%;
+    --muted-foreground: 215 12% 55%;
+
+    --accent: 170 60% 45%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 210 40% 98%;
+
+    --border: 215 20% 22%;
+    --input: 215 20% 22%;
+    --ring: 200 75% 50%;
+
+    --surface-elevated: 215 25% 14%;
+    --bio-process: 200 70% 55%;
+    --mol-function: 280 50% 60%;
+    --cell-component: 145 50% 50%;
+    --data-highlight: 45 85% 60%;
+    --graph-edge: 215 15% 35%;
+    --code-bg: 215 25% 10%;
+
+    --sidebar-background: 215 30% 6%;
+    --sidebar-foreground: 210 15% 85%;
+    --sidebar-primary: 200 75% 55%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 215 25% 12%;
+    --sidebar-accent-foreground: 210 15% 85%;
+    --sidebar-border: 215 20% 15%;
+    --sidebar-ring: 200 75% 55%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+  }
+
+  code, .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+@layer utilities {
+  .namespace-bp {
+    color: hsl(var(--bio-process));
+  }
+  .namespace-mf {
+    color: hsl(var(--mol-function));
+  }
+  .namespace-cc {
+    color: hsl(var(--cell-component));
+  }
+  .bg-namespace-bp {
+    background-color: hsl(var(--bio-process));
+  }
+  .bg-namespace-mf {
+    background-color: hsl(var(--mol-function));
+  }
+  .bg-namespace-cc {
+    background-color: hsl(var(--cell-component));
+  }
+  .surface-elevated {
+    background-color: hsl(var(--surface-elevated));
+  }
+  .bg-code {
+    background-color: hsl(var(--code-bg));
+  }
+}
